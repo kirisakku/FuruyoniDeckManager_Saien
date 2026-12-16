@@ -7,6 +7,9 @@
 * ふるよに再演コモンズ/BakaFire,TOKIAME （https://furuyoni.sekiseiro.com/re/add-contents/commons/）
 
 ## リリースノート
+### v1.1 (2026/12/17)
+S1-2対応。
+
 ### v1.0（2026/06/06）
 再演版リリース。
 
