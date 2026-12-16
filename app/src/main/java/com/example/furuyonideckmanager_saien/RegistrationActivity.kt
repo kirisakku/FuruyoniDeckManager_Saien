@@ -69,6 +69,7 @@ class RegistrationActivity : AppCompatActivity() {
         binding.raira.setOnClickListener {onButtonTapped(binding.raira, "raira")}
         binding.korunu.setOnClickListener {onButtonTapped(binding.korunu, "korunu")}
         binding.megumi.setOnClickListener {onButtonTapped(binding.megumi, "megumi")}
+        binding.utsuro.setOnClickListener {onButtonTapped(binding.utsuro, "utsuro")}
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

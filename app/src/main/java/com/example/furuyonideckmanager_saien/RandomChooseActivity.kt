@@ -60,6 +60,9 @@ class RandomChooseActivity : AppCompatActivity() {
         if (binding.megumiCheckbox.isChecked() == true) {
             checkedMegami.add("メグミ")
         }
+        if (binding.utsuroCheckbox.isChecked() == true) {
+            checkedMegami.add("ウツロ")
+        }
 
         return checkedMegami;
     }
@@ -200,6 +203,7 @@ class RandomChooseActivity : AppCompatActivity() {
             binding.rairaCheckbox.setChecked(checked);
             binding.korunuCheckbox.setChecked(checked);
             binding.megumiCheckbox.setChecked(checked);
+            binding.utsuroCheckbox.setChecked(checked);
 
             // フラグを反転
             checked = !checked;

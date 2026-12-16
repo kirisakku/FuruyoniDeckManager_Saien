@@ -146,6 +146,8 @@ class ThreeMegamiRegisterActivity : AppCompatActivity(), GroupNameDialog.Listene
         binding.korunuA1.setOnClickListener {onButtonTapped(binding.korunuA1, "korunu_a1")}
         binding.megumi.setOnClickListener {onButtonTapped(binding.megumi, "megumi")}
         binding.megumiA1.setOnClickListener {onButtonTapped(binding.megumiA1, "megumi_a1")}
+        binding.utsuro.setOnClickListener {onButtonTapped(binding.utsuro, "utsuro")}
+        binding.utsuroA1.setOnClickListener {onButtonTapped(binding.utsuroA1, "utsuro_a1")}
     }
 
     /**

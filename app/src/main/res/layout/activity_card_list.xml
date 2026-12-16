@@ -265,6 +265,22 @@
                     app:srcCompat="@drawable/megumi"
                     tools:layout_editor_absoluteX="16dp"
                     tools:layout_editor_absoluteY="16dp" />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+
+                <ImageButton
+                    android:id="@+id/utsuro"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="#0000"
+                    android:contentDescription="@string/utsuro"
+                    android:padding="5dp"
+                    android:scaleType="centerInside"
+                    app:srcCompat="@drawable/utsuro"
+                    tools:layout_editor_absoluteX="16dp"
+                    tools:layout_editor_absoluteY="16dp" />
             </TableRow>
         </TableLayout>
     </LinearLayout>

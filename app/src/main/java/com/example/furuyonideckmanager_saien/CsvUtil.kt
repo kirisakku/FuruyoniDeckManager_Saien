@@ -391,6 +391,7 @@ fun getAllMegamiNames(): List<String> {
         "sariya",
         "raira",
         "korunu",
-        "megumi"
+        "megumi",
+        "utsuro"
     );
 }

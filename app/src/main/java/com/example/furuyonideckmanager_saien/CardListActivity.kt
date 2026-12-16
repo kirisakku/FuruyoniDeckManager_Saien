@@ -39,6 +39,7 @@ class CardListActivity : AppCompatActivity() {
         binding.raira.setOnClickListener {onButtonTapped("raira")}
         binding.korunu.setOnClickListener {onButtonTapped("korunu")}
         binding.megumi.setOnClickListener {onButtonTapped("megumi")}
+        binding.utsuro.setOnClickListener {onButtonTapped("utsuro")}
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

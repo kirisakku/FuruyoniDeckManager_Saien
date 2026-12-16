@@ -1,9 +1,9 @@
 N-1,遠心撃,攻撃,-,08_hagane_o_n_1.png,O,n,n,n,n,n,n
 N-2,砂風塵,攻撃,-,08_hagane_o_n_2.png,O,n,n,n,n,y,n
-N-3,大地砕き,攻撃,全力,na_08_hagane_o_n_3.png,O,y,n,n,n,y,n
+N-3,大地砕き,攻撃,全力,08_hagane_o_n_3_s1_2.png,O,y,n,n,n,y,n
 N-4,超反動,行動,-,na_08_hagane_o_n_4_s6_2.png,O,n,n,y,n,n,n
 N-5,円舞錬,行動,-,na_08_hagane_o_n_5.png,O,n,n,y,n,n,n
-N-6,鐘鳴らし,行動,-,08_hagane_o_n_6.png,O,n,n,n,n,n,y
+N-6,鐘鳴らし,行動,-,08_hagane_o_n_6_s1_2.png,O,n,y,n,n,n,y
 N-7,引力場,付与,対応,08_hagane_o_n_7.png,O,n,n,y,n,n,n
 S-1,大天空クラッシュ,攻撃,-,na_08_hagane_o_s_1_s5.png,O,n,n,n,n,n,n
 S-2,大破鐘メガロベル,行動,対応,08_hagane_o_s_2.png,O,n,n,y,y,n,n
